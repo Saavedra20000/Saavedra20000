@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Felipe 👋
 
-<!--
-**Saavedra20000/Saavedra20000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Licenciatura en Informática (3er año)
 
-Here are some ideas to get you started:
+💻 Backend Developer en formación
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologías
+
+- Java
+- SQL
+- SQLite
+- Maven
+- Git
+
+## Proyectos
+
+📦 Sistema de Gestión de Stock y Ventas  
+Desarrollado en Java utilizando SQLite.
+
+👉 https://github.com/Saavedra20000/sistema-stock-java
+
+## Objetivo
+
+Buscando mi primera experiencia como desarrollador backend junior o trainee.

@@ -1,4 +1,4 @@
-# Hi, I'm Felipe 👋
+# Hola, Soy Felipe 👋
 
 🎓 Licenciatura en Informática (3er año)
 

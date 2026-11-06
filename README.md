@@ -8,8 +8,6 @@
 
 - Java
 - SQL
-- SQLite
-- Maven
 - Git
 
 ## Proyectos
